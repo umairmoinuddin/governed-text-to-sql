@@ -1,5 +1,7 @@
 # Mechanistic interpretability of governed text-to-SQL decisions
 
+[![Steering changed unrelated predictions. Seed 11 18 changes, Seed 29 49 changes, Seed 47 2 changes. Effects varied by training seed. Keep permission checks in the compiler.](story.png)](open_weights/)
+
 [Open-weight intervention study](open_weights/) · On SmolLM2-135M, a sparse intervention changed two of 16 denied answers in each of three runs. Negative held-out variance explained limits the interpretation. The experiment uses SAELens and a TransformerLens HookPoint and runs separately from the SQL classifier.
 
 **Does feature steering generalize across wording?** Four new phrasings of 60 synthetic questions produced 218, 181 and 230 correct classifications out of 240 for seeds 11, 29 and 47. Before intervention, the weakest model missed 5 of 48 required denials. No queries were executed.
