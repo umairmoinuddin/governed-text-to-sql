@@ -1,4 +1,10 @@
-# Tenant-aware text-to-SQL for revenue questions
+# Mechanistic interpretability of governed text-to-SQL decisions
+
+**Can a sparse feature change the selected revenue metric?** Steering moved the classifier toward gross revenue, yet none of six paired net examples switched to gross. In one run seven unrelated predictions changed. The compiler still controls SQL execution.
+
+[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_cases.py)
+
+## Tenant-aware text-to-SQL for revenue questions
 
 Atlas has 320 USD in gross revenue and 290 USD in net revenue. When a user asks for “revenue,” either answer could be misleading. I require an explicit metric and take the tenant from the session before compiling a parameterized query.
 

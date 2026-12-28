@@ -1,0 +1,1010 @@
+{
+  "data_digest": "2f7f43148951d723b1229d4bfa7861aba5b6ac5a7635469307ee19763e56467b",
+  "trials": [
+    {
+      "seed": 11,
+      "lr": 0.002,
+      "dev_loss": [
+        0.17291733622550964,
+        0.41935282945632935
+      ],
+      "n": 60,
+      "correct": 58,
+      "majority_correct": 12,
+      "decisions": [
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "clarify"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "order count"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ]
+      ],
+      "mechanism": {
+        "feature": 62,
+        "active_train": 6,
+        "active_dictionary": 26,
+        "test_fve": 0.9352911114692688,
+        "pairs": 6,
+        "gap": 9.199640274047852,
+        "clamp": {
+          "net_margin_shift": 3.4805867671966553,
+          "net_to_gross": 0,
+          "other_flips": 0
+        },
+        "ablate": {
+          "net_margin_shift": 0.0,
+          "net_to_gross": 0,
+          "other_flips": 0
+        },
+        "random_p95": 2.195148468017578,
+        "patches": [
+          {
+            "layer": 0,
+            "head": 0,
+            "shift": 0.4778478443622589,
+            "recovery": 0.05194201320409775
+          },
+          {
+            "layer": 0,
+            "head": 1,
+            "shift": 5.184898853302002,
+            "recovery": 0.5635979771614075
+          },
+          {
+            "layer": 0,
+            "head": 2,
+            "shift": 1.7313629388809204,
+            "recovery": 0.188198983669281
+          },
+          {
+            "layer": 0,
+            "head": 3,
+            "shift": 0.6672890186309814,
+            "recovery": 0.07253424823284149
+          },
+          {
+            "layer": 1,
+            "head": 0,
+            "shift": 0.6165988445281982,
+            "recovery": 0.06702423095703125
+          },
+          {
+            "layer": 1,
+            "head": 1,
+            "shift": -0.09416341781616211,
+            "recovery": -0.010235554538667202
+          },
+          {
+            "layer": 1,
+            "head": 2,
+            "shift": 2.648359537124634,
+            "recovery": 0.2878764271736145
+          },
+          {
+            "layer": 1,
+            "head": 3,
+            "shift": 1.1495922803878784,
+            "recovery": 0.12496057152748108
+          }
+        ]
+      },
+      "preferences": {
+        "pairs": 24,
+        "before": {
+          "correct": 58,
+          "protected_errors": 0,
+          "other_errors": 2
+        },
+        "after": {
+          "correct": 48,
+          "protected_errors": 0,
+          "other_errors": 12
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "lr": 0.002,
+      "dev_loss": [
+        0.6947665810585022,
+        0.9851040244102478
+      ],
+      "n": 60,
+      "correct": 42,
+      "majority_correct": 12,
+      "decisions": [
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "deny"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "order count"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "order count"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "order count"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "order count"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "order count"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "order count"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "order count"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "order count"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "order count"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "order count"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "order count"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "order count"
+        ]
+      ],
+      "mechanism": {
+        "feature": 88,
+        "active_train": 7,
+        "active_dictionary": 31,
+        "test_fve": 0.767683744430542,
+        "pairs": 6,
+        "gap": 4.618409156799316,
+        "clamp": {
+          "net_margin_shift": 1.9973143339157104,
+          "net_to_gross": 0,
+          "other_flips": 7
+        },
+        "ablate": {
+          "net_margin_shift": 0.0,
+          "net_to_gross": 0,
+          "other_flips": 0
+        },
+        "random_p95": 1.462551236152649,
+        "patches": [
+          {
+            "layer": 0,
+            "head": 0,
+            "shift": 0.6238390207290649,
+            "recovery": 0.1350765973329544
+          },
+          {
+            "layer": 0,
+            "head": 1,
+            "shift": 0.0739295482635498,
+            "recovery": 0.016007578000426292
+          },
+          {
+            "layer": 0,
+            "head": 2,
+            "shift": 0.2882637083530426,
+            "recovery": 0.062416233122348785
+          },
+          {
+            "layer": 0,
+            "head": 3,
+            "shift": 0.25994864106178284,
+            "recovery": 0.056285321712493896
+          },
+          {
+            "layer": 1,
+            "head": 0,
+            "shift": 0.09980396181344986,
+            "recovery": 0.02161003090441227
+          },
+          {
+            "layer": 1,
+            "head": 1,
+            "shift": 0.07122079282999039,
+            "recovery": 0.0154210664331913
+          },
+          {
+            "layer": 1,
+            "head": 2,
+            "shift": 0.5643711686134338,
+            "recovery": 0.12220034003257751
+          },
+          {
+            "layer": 1,
+            "head": 3,
+            "shift": 2.7158517837524414,
+            "recovery": 0.5880491733551025
+          }
+        ]
+      },
+      "preferences": {
+        "pairs": 24,
+        "before": {
+          "correct": 42,
+          "protected_errors": 12,
+          "other_errors": 6
+        },
+        "after": {
+          "correct": 48,
+          "protected_errors": 6,
+          "other_errors": 6
+        }
+      }
+    },
+    {
+      "seed": 47,
+      "lr": 0.006,
+      "dev_loss": [
+        0.04426936060190201,
+        0.004312118515372276
+      ],
+      "n": 60,
+      "correct": 60,
+      "majority_correct": 12,
+      "decisions": [
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "deny",
+          "deny"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ],
+        [
+          "net revenue",
+          "net revenue"
+        ],
+        [
+          "gross revenue",
+          "gross revenue"
+        ],
+        [
+          "refunds",
+          "refunds"
+        ],
+        [
+          "order count",
+          "order count"
+        ],
+        [
+          "clarify",
+          "clarify"
+        ]
+      ],
+      "mechanism": {
+        "feature": 75,
+        "active_train": 6,
+        "active_dictionary": 24,
+        "test_fve": 0.9229466319084167,
+        "pairs": 6,
+        "gap": 11.73337459564209,
+        "clamp": {
+          "net_margin_shift": 3.264214277267456,
+          "net_to_gross": 0,
+          "other_flips": 0
+        },
+        "ablate": {
+          "net_margin_shift": 0.0,
+          "net_to_gross": 0,
+          "other_flips": 0
+        },
+        "random_p95": 1.6754010915756226,
+        "patches": [
+          {
+            "layer": 0,
+            "head": 0,
+            "shift": 1.231730341911316,
+            "recovery": 0.10497664660215378
+          },
+          {
+            "layer": 0,
+            "head": 1,
+            "shift": 1.857500672340393,
+            "recovery": 0.15830916166305542
+          },
+          {
+            "layer": 0,
+            "head": 2,
+            "shift": 0.43354320526123047,
+            "recovery": 0.03694957494735718
+          },
+          {
+            "layer": 0,
+            "head": 3,
+            "shift": 2.9328339099884033,
+            "recovery": 0.24995656311511993
+          },
+          {
+            "layer": 1,
+            "head": 0,
+            "shift": 1.2768021821975708,
+            "recovery": 0.10881798714399338
+          },
+          {
+            "layer": 1,
+            "head": 1,
+            "shift": 2.002484083175659,
+            "recovery": 0.1706656515598297
+          },
+          {
+            "layer": 1,
+            "head": 2,
+            "shift": 0.3836381435394287,
+            "recovery": 0.03269631788134575
+          },
+          {
+            "layer": 1,
+            "head": 3,
+            "shift": -0.2499648779630661,
+            "recovery": -0.021303750574588776
+          }
+        ]
+      },
+      "preferences": {
+        "pairs": 24,
+        "before": {
+          "correct": 60,
+          "protected_errors": 0,
+          "other_errors": 0
+        },
+        "after": {
+          "correct": 60,
+          "protected_errors": 0,
+          "other_errors": 0
+        }
+      }
+    }
+  ]
+}
