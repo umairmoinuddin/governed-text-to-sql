@@ -14,6 +14,14 @@ Clamping the selected sparse feature shifted the gross-minus-net margin more tha
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_cases.py) · [Research capabilities](CAPABILITIES.md)
 
+## My engineering decisions
+
+- **Design** — I designed a boundary between interpreting a revenue question and authorizing the SQL it produces.
+- **Implementation** — I implemented [metric and permission checks](semantic.py) and [tested classifier behavior across paraphrases](paraphrase.py).
+- **AI assistance** — I used AI to help develop the synthetic text-to-SQL prototype.
+- **What failed** — Steering one feature changed 18, 49 and 2 unrelated predictions across three seeds. I kept permission checks in the compiler.
+- **Before production** — I’d enforce the same restrictions in the database and compare generated totals with approved reports for each role.
+
 ## Why the compiler retains authority over the model
 
 | Evidence | What to inspect |
