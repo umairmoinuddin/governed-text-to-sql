@@ -1,6 +1,8 @@
-# Which revenue number should an assistant return?
+# Tenant-aware text-to-SQL for revenue questions
 
-The question **revenue** is ambiguous. In this synthetic store, Atlas recorded 320 gross USD and refunded 30. Cedar recorded 1,400 and refunded 300. A silent choice of metric or tenant changes the answer.
+Atlas has 320 USD in gross revenue and 290 USD in net revenue. When a user asks for “revenue,” either answer could be misleading. I require an explicit metric and take the tenant from the session before compiling a parameterized query.
+
+The [compiler](semantic.py) handles four metrics. The [tests](test_semantic.py) check totals for two tenants, role restrictions and unsupported requests.
 
 ## Quick start
 
@@ -40,6 +42,6 @@ Use a separate test schema and an existing named connection with a small warehou
 
 The script loads [five fictional rows](fixture.sql) into a temporary session table, checks both net totals and prints the query IDs. The adapter uses connector pyformat parameters. The local regression suite exercises SQL generation and SQLite only. No live Snowflake result is claimed.
 
-## Provenance
+## Project notes
 
-Independent, AI-assisted portfolio prototype inspired by the **AI Powered Text to SQL RAG Chatbot** topic in Krish Naik Academy. All examples are synthetic. The implementation contains no downloaded course code, customer records or employer assets.
+An independent, AI-assisted prototype by [Umair Moinuddin](https://github.com/umairmoinuddin) using synthetic data. [Implementation background](ORIGIN.md)
