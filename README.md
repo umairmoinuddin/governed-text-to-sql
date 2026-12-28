@@ -2,6 +2,8 @@
 
 Atlas has 320 USD in gross revenue and 290 USD in net revenue. When a user asks for “revenue,” either answer could be misleading. I require an explicit metric and take the tenant from the session before compiling a parameterized query.
 
+![Gross revenue is 320 USD and net revenue is 290 USD](preview.png)
+
 The [compiler](semantic.py) handles four metrics. The [tests](test_semantic.py) check totals for two tenants, role restrictions and unsupported requests.
 
 ## Quick start
