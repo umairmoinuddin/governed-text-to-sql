@@ -1,5 +1,15 @@
 # Can a sparse feature change the selected revenue metric?
 
+## Constitutional DPO and sparse autoencoders
+
+The [additional experiment](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/blob/research/agent-evaluation/acceleration/POST_TRAINING.md) maps two principles to preference pairs. Support callers cannot read revenue, and unspecified revenue requires clarification. For each protected example the reference policy compares the correct response to both possible revenue metrics. These 48 training pairs differ from the earlier 24-pair experiment below.
+
+## Reinforcement fine-tuning
+
+The same supervised transformer receives sampled policy-gradient updates in a separate arm. Under seed 11, development selection improved test accuracy from 58/60 to 60/60. Under seed 29 it stayed at 42/60. The model selects actions, never runs arbitrary SQL. Mechanistic interpretability experiments measure activation changes independently of the training comparison.
+
+[Project evidence and related studies](CAPABILITIES.md)
+
 ## Counterfactual experiment
 
 The [compiler](semantic.py) labels 180 examples. Three prefixes separate training, validation and testing. A two-layer transformer predicts one of four metrics, clarification or denial. The test set changes the prefix while preserving familiar metric combinations. The output is a class label, never a SQL statement.
@@ -22,7 +32,7 @@ The next test should hold out semantic combinations as well as wording and compa
 
 ## Reproduce the study
 
-Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
+Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/tree/research/agent-evaluation). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
 
 ```sh
 python acceleration/run.py .. runs/fixed --age-days 15 --approved-simulation

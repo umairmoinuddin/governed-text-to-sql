@@ -2,7 +2,11 @@
 
 **Can a sparse feature change the selected revenue metric?** Steering moved the classifier toward gross revenue, yet none of six paired net examples switched to gross. In one run seven unrelated predictions changed. The compiler still controls SQL execution.
 
-[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_cases.py)
+[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_cases.py) · [Research capabilities](CAPABILITIES.md)
+
+## Mechanistic interpretability and post-training
+
+[Constitutional DPO and sparse autoencoders](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/blob/research/agent-evaluation/acceleration/POST_TRAINING.md) address different questions. Can explicit rules improve role and ambiguity decisions? Can a learned feature change a metric prediction? **Reinforcement fine-tuning** uses the compiler’s labels as reward. The SQL compiler remains responsible for tenant and role checks.
 
 ## Tenant-aware text-to-SQL for revenue questions
 
