@@ -4,9 +4,34 @@
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_cases.py) · [Research capabilities](CAPABILITIES.md)
 
+## Why the compiler retains authority over the model
+
+| Evidence | What to inspect |
+|---|---|
+| Source code | [Semantic compiler](semantic.py) and [SQL fixtures](fixture.sql) |
+| Reproducible experiment | [Run the comparison](evidence.py) and inspect its [recorded output](evidence.json). |
+| Baseline | A constant majority label gets 12/60. The three recorded neural runs get 58, 42 and 60 correct on the same 60 template variants. |
+| Measured failure | The weakest run makes 18 errors. The compiler correctly asks for clarification on “revenue” and refuses a support user’s net revenue query. |
+| Architectural decision | Use the learned label as a proposal only. Resolve tenant and role in application code and bind query values before execution. |
+| Deployment evidence | [Local startup test](test_evidence.py) and [GitHub Actions runs](https://github.com/umairmoinuddin/governed-text-to-sql/actions/workflows/check.yml?query=branch%3Amain). No production deployment is claimed. |
+
+<details>
+<summary>Reproduce the result with Python 3.12 and the standard library</summary>
+
+```sh
+python evidence.py
+python -m unittest -v test_evidence
+```
+
+Run the compiler against SQLite and rescore saved decisions. The experiment checks label ordering against [generated cases](research_cases.py). It does not retrain the transformer.
+
+The test copies only the listed source files and fixtures into a temporary directory, starts a separate Python process with site packages disabled and compares its output with the recorded JSON. Local SQLite only. The check returns $320 gross and $290 net for Atlas and exercises two refusal paths. A Snowflake deployment remains unverified.
+
+</details>
+
 ## Mechanistic interpretability and post-training
 
-[Constitutional DPO and sparse autoencoders](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/blob/research/agent-evaluation/acceleration/POST_TRAINING.md) address different questions. Can explicit rules improve role and ambiguity decisions? Can a learned feature change a metric prediction? **Reinforcement fine-tuning** uses the compiler’s labels as reward. The SQL compiler remains responsible for tenant and role checks.
+[Constitutional DPO and sparse autoencoders](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/blob/main/acceleration/POST_TRAINING.md) address different questions. Can explicit rules improve role and ambiguity decisions? Can a learned feature change a metric prediction? **Reinforcement fine-tuning** uses the compiler’s labels as reward. The SQL compiler remains responsible for tenant and role checks.
 
 ## Tenant-aware text-to-SQL for revenue questions
 

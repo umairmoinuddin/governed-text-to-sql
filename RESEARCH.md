@@ -2,7 +2,7 @@
 
 ## Constitutional DPO and sparse autoencoders
 
-The [additional experiment](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/blob/research/agent-evaluation/acceleration/POST_TRAINING.md) maps two principles to preference pairs. Support callers cannot read revenue, and unspecified revenue requires clarification. For each protected example the reference policy compares the correct response to both possible revenue metrics. These 48 training pairs differ from the earlier 24-pair experiment below.
+The [additional experiment](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/blob/main/acceleration/POST_TRAINING.md) maps two principles to preference pairs. Support callers cannot read revenue, and unspecified revenue requires clarification. For each protected example the reference policy compares the correct response to both possible revenue metrics. These 48 training pairs differ from the earlier 24-pair experiment below.
 
 ## Reinforcement fine-tuning
 
@@ -32,7 +32,7 @@ The next test should hold out semantic combinations as well as wording and compa
 
 ## Reproduce the study
 
-Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/tree/research/agent-evaluation). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
+Use the default branches of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
 
 ```sh
 python acceleration/run.py .. runs/fixed --age-days 15 --approved-simulation

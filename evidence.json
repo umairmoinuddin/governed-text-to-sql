@@ -1,0 +1,13 @@
+{
+  "clarification_required": true,
+  "constant_label_correct": 12,
+  "gross_usd": 320,
+  "net_usd": 290,
+  "recorded_model_correct": [
+    58,
+    42,
+    60
+  ],
+  "support_denied": true,
+  "test_cases": 60
+}
