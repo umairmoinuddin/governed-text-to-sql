@@ -1,5 +1,7 @@
 # Mechanistic interpretability of governed text-to-SQL decisions
 
+[Open-weight intervention study](open_weights/) · On SmolLM2-135M, a sparse intervention changed two of 16 denied answers in each of three runs. Negative held-out variance explained limits the interpretation. The experiment uses SAELens and a TransformerLens HookPoint and runs separately from the SQL classifier.
+
 **Does feature steering generalize across wording?** Four new phrasings of 60 synthetic questions produced 218, 181 and 230 correct classifications out of 240 for seeds 11, 29 and 47. Before intervention, the weakest model missed 5 of 48 required denials. No queries were executed.
 
 Clamping the selected sparse feature shifted the gross-minus-net margin more than the 95th percentile of 64 norm-matched random directions in each run. Among 24 net prompts, the final prediction was gross on 0, 1 and 0 respectively. The clamp also changed **18, 49 and 2 unrelated predictions**. Keep role checks in the compiler.
