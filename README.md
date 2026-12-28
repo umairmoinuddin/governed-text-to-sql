@@ -1,5 +1,11 @@
 # Mechanistic interpretability of governed text-to-SQL decisions
 
+**Does feature steering generalize across wording?** Four new phrasings of 60 synthetic questions produced 218, 181 and 230 correct classifications out of 240 for seeds 11, 29 and 47. Before intervention, the weakest model missed 5 of 48 required denials. No queries were executed.
+
+Clamping the selected sparse feature shifted the gross-minus-net margin more than the 95th percentile of 64 norm-matched random directions in each run. Among 24 net prompts, the final prediction was gross on 0, 1 and 0 respectively. The clamp also changed **18, 49 and 2 unrelated predictions**. Keep role checks in the compiler.
+
+[Results](paraphrase.json) · [Experiment](paraphrase.py). Clone [the platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/tree/ef7425e) beside this repository, install its acceleration requirements and run `python paraphrase.py > observed.json`. The training vocabulary maps novel words to a shared unknown token. These are generated variants, so they cannot establish accuracy on independent human questions.
+
 **Can a sparse feature change the selected revenue metric?** Steering moved the classifier toward gross revenue, yet none of six paired net examples switched to gross. In one run seven unrelated predictions changed. The compiler still controls SQL execution.
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_cases.py) · [Research capabilities](CAPABILITIES.md)
